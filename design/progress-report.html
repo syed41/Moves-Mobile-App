@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MOVES · Progress report</title>
+<style>
+:root{--ink:#0a1721;--ink2:#17242e;--sand:#ede8e3;--red:#ed3b45;--mute:rgba(10,23,33,.6);--line:rgba(10,23,33,.1)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--sand);color:var(--ink);font:400 16px/1.6 'Public Sans',system-ui,-apple-system,sans-serif;padding:48px 20px 96px}
+.page{max-width:820px;margin:0 auto}
+.hero{background:var(--ink2);color:#fff;border-radius:28px;padding:44px 40px}
+.hero small{font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.65)}
+.hero h1{font:400 44px/1.1 'Questrial','Public Sans',sans-serif;margin:12px 0 14px}
+.hero p{color:rgba(255,255,255,.75);max-width:560px}
+.meta{display:flex;gap:28px;margin-top:26px;flex-wrap:wrap;font-size:13px;color:rgba(255,255,255,.7)}
+.meta b{display:block;color:#fff;font-weight:600;font-size:14px}
+h2{font:400 28px/1.2 'Questrial','Public Sans',sans-serif;margin:52px 0 6px}
+h2 i{font-style:normal;color:var(--red);margin-right:10px;font-size:16px;font-family:'Public Sans',sans-serif;font-weight:600}
+.lead{color:var(--mute);margin-bottom:18px}
+.card{background:#fff;border-radius:20px;padding:24px 26px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:20px}
+.stat{background:#fff;border-radius:20px;padding:20px}
+.stat b{display:block;font:400 40px/1 'Questrial','Public Sans',sans-serif}
+.stat span{font-size:13px;color:var(--mute)}
+ul{padding-left:20px}li{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);padding:0 0 10px;font-weight:600}
+td{padding:12px 0;border-top:1px solid var(--line);vertical-align:top}
+td:last-child,th:last-child{text-align:right;white-space:nowrap}
+.tag{display:inline-block;border-radius:999px;padding:2px 11px;font-size:12px;font-weight:600}
+.done{background:var(--ink);color:#fff}.prog{background:var(--red);color:#fff}.next{background:rgba(10,23,33,.08)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{background:rgba(10,23,33,.07);border-radius:999px;padding:5px 13px;font-size:13px;font-weight:500}
+.steps{display:grid;gap:12px}
+.step{background:#fff;border-radius:20px;padding:20px 24px;display:flex;gap:18px}
+.step .n{font:400 28px/1 'Questrial',sans-serif;color:var(--red);flex:none;width:30px}
+.step h3{font-size:16px;font-weight:600;margin-bottom:2px}.step p{font-size:14px;color:var(--mute)}
+footer{margin-top:56px;font-size:13px;color:var(--mute);text-align:center}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.card,.stat,.step,tr{break-inside:avoid}h2{break-after:avoid}
+@page{margin:0;background:#ede8e3}
+@media print{body{padding:36px 24px}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<div class="hero">
+  <small>Project progress report</small>
+  <h1>MOVES mobile app</h1>
+  <p>A summary of the design work completed, how your feedback has been applied, and where development stands.</p>
+  <div class="meta">
+    <div><b>Report date</b>22 December 2026</div>
+    <div><b>Design version</b>V2 · client feedback build</div>
+    <div><b>Platform</b>iPhone and Android</div>
+  </div>
+</div>
+
+<h2><i>01</i>Summary</h2>
+<p class="lead">Where we are today.</p>
+<div class="card">
+  <p>The full design for the MOVES app is complete and has been updated with your feedback. It is available as an interactive prototype that you can tap through on screen. Development has started: the shared building blocks of the app (buttons, cards, timers, lists, forms, navigation and more) are now built in code, ready for the screens to be assembled from them.</p>
+</div>
+<div class="stats">
+  <div class="stat"><b>79</b><span>screens designed</span></div>
+  <div class="stat"><b>7</b><span>app areas covered</span></div>
+  <div class="stat"><b>V2</b><span>feedback applied</span></div>
+  <div class="stat"><b>20+</b><span>coded components</span></div>
+</div>
+
+<h2 style="break-before:page"><i>02</i>Design</h2>
+<p class="lead">79 screens across the whole patient journey, in an interactive prototype.</p>
+<div class="card">
+  <table>
+    <tr><th>Area</th><th>Screens</th></tr>
+    <tr><td><b>Start and account</b><br><span style="color:var(--mute);font-size:14px">Splash, welcome, onboarding, clinic code, Face ID and log in</span></td><td>12</td></tr>
+    <tr><td><b>Home and wear time</b><br><span style="color:var(--mute);font-size:14px">Home, wear timer, Move day, smart nudges, lock screen and home screen widgets, reminders</span></td><td>15</td></tr>
+    <tr><td><b>Plan and progress</b><br><span style="color:var(--mute);font-size:14px">Treatment overview, 3D plan, schedule changes, whitening, payments, visits, smile progress, retainers</span></td><td>17</td></tr>
+    <tr><td><b>Check-in photos</b><br><span style="color:var(--mute);font-size:14px">Guided camera, photo checks, review and send, offline, check-in history</span></td><td>11</td></tr>
+    <tr><td><b>Care and support</b><br><span style="color:var(--mute);font-size:14px">Tap to call, chat with the dentist and support, questions, report a problem, replacements</span></td><td>9</td></tr>
+    <tr><td><b>Notifications</b></td><td>3</td></tr>
+    <tr><td><b>Profile and account</b><br><span style="color:var(--mute);font-size:14px">Personal details, Face ID, terms, privacy, log out, delete account</span></td><td>7</td></tr>
+    <tr><td><b>Later · not in version one</b><br><span style="color:var(--mute);font-size:14px">Apple Watch, tap phone on case, smile film and sharing</span></td><td>5</td></tr>
+  </table>
+</div>
+<p class="lead" style="margin-top:14px">Version one covers 74 screens; the final 5 are designed now so we can plan for them, but are held for a later release.</p>
+
+<h2><i>03</i>Your feedback, applied</h2>
+<p class="lead">The V2 prototype is the build that carries your feedback.</p>
+<div class="card">
+  <ul>
+    <li>Your feedback has been worked into the design elements across the screens, and the result is the V2 prototype.</li>
+    <li>Each screen has a reference code (for example B1 for Home, D4 for the guided camera) so any change can be pointed to precisely.</li>
+    <li>The prototype includes a Hotspots view that highlights everything tappable, which makes review quicker.</li>
+    <li>The design has been tidied into one consistent system, described below, so the improvements apply across every screen rather than screen by screen.</li>
+  </ul>
+</div>
+
+<h2><i>04</i>Design system</h2>
+<p class="lead">One set of colours, type and components used throughout.</p>
+<div class="card">
+  <p style="margin-bottom:14px"><b>Foundations</b></p>
+  <div class="chips">
+    <span>Ink, sand and one signal red</span><span>Questrial for titles and numbers</span><span>Public Sans for reading and tapping</span><span>Consistent corner radii</span><span>20pt screen margins</span><span>44 to 54pt tap targets</span>
+  </div>
+  <p style="margin:22px 0 14px"><b>Components</b></p>
+  <div class="chips">
+    <span>Buttons</span><span>Status pills</span><span>Filter chips</span><span>Progress bars</span><span>Wear timer card</span><span>Plan card</span><span>Quick tiles</span><span>List rows</span><span>Detail fields</span><span>Clinic code input</span><span>Number pad</span><span>Tab bar</span><span>Screen header</span><span>Chat bubbles</span><span>Photo thumbnails</span><span>Camera guide</span><span>Bottom sheet</span>
+  </div>
+  <p style="margin-top:18px;font-size:14px;color:var(--mute)">The full component sheet is shared with this report as <b>components.html</b>.</p>
+</div>
+
+<h2><i>05</i>Development</h2>
+<p class="lead">Built with React Native and Expo, so one codebase serves iPhone and Android.</p>
+<div class="card">
+  <table>
+    <tr><th>Item</th><th>Status</th></tr>
+    <tr><td>Project set up and shared on GitHub</td><td><span class="tag done">Done</span></td></tr>
+    <tr><td>Design tokens in code (colour, type, spacing, radii)</td><td><span class="tag done">Done</span></td></tr>
+    <tr><td>Reusable component library, matching the design</td><td><span class="tag done">Done</span></td></tr>
+    <tr><td>Component gallery, viewable in a web browser</td><td><span class="tag done">Done</span></td></tr>
+    <tr><td>Check on real iPhone and Android devices</td><td><span class="tag prog">In progress</span></td></tr>
+    <tr><td>Building the 74 version-one screens from the components</td><td><span class="tag next">Next</span></td></tr>
+    <tr><td>Navigation, wear timer logic, camera and check-ins</td><td><span class="tag next">Next</span></td></tr>
+    <tr><td>Connecting to the clinic backend, notifications, Face ID</td><td><span class="tag next">Next</span></td></tr>
+  </table>
+</div>
+
+<h2><i>06</i>Next steps</h2>
+<p class="lead">What happens from here.</p>
+<div class="steps">
+  <div class="step"><div class="n">1</div><div><h3>Your review</h3><p>Please look through the V2 prototype and the component sheet and tell us anything to change before we build further.</p></div></div>
+  <div class="step"><div class="n">2</div><div><h3>Device testing</h3><p>We check the components on real iPhone and Android devices.</p></div></div>
+  <div class="step"><div class="n">3</div><div><h3>Screen build</h3><p>We assemble the version-one screens, starting with start and account, then home and wear time.</p></div></div>
+</div>
+
+<h2><i>07</i>Shared with this report</h2>
+<div class="card">
+  <ul>
+    <li><b>MOVES-prototype.html</b> · the interactive V2 design prototype (79 screens)</li>
+    <li><b>components.html</b> · the visual component sheet</li>
+    <li><b>GitHub repository</b> · the app code, including the component library</li>
+  </ul>
+</div>
+
+<footer>MOVES mobile app · Progress report · 22 December 2026</footer>
+</div>
+</body>
+</html>
